@@ -38,7 +38,7 @@
     "sourceFiles": [
       {
         "name": "nodes.jsonl",
-        "sha256": "42a35f42ab96bb1cb9446e09b2e4287e58277071cdd91bdfde626cf2c6fb1939"
+        "sha256": "b01e9d881df1c54d09a2173eb05c99c32a9cd79464a11004265937659a273696"
       },
       {
         "name": "lineage.jsonl",
@@ -54,15 +54,15 @@
       },
       {
         "name": "paper-themes.jsonl",
-        "sha256": "2c1c4b701e2c3df44ca762ebc05f0dfaa945b6d03000b96db1b265e5663f80c9"
+        "sha256": "006b164b9e5b94cfc79051fbaa6fe9c68a53fe077582d333f58a9771827702e5"
       },
       {
         "name": "stories.jsonl",
-        "sha256": "948ea6507d34fb6b4eb51a4c286f86654a722258bb9bfc997423100e8b5103d7"
+        "sha256": "ef76d629fc67019aa8b7985f8eb8daaf94a691ee7919928a0f32a374af1a4977"
       },
       {
         "name": "copy.jsonl",
-        "sha256": "8b00ebd34452c0c8d03275a40a5ab208518b38a377d268b1b7783667bf6bc736"
+        "sha256": "aaa9ddb2650645525c7a7790bef64c0cda4e20711cc8b357b8a90e3908f1c2a9"
       },
       {
         "name": "edges.jsonl",
@@ -126,7 +126,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "9ce038404036b1cce91cf69d20b001ba7f3ac1b5c84feb6356c2bbcd19257b02",
       "year": 2005,
       "yearBasis": "openalex.year",
       "yearRaw": "2005",
@@ -156,7 +155,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "71a65c3e492c2c9e3cd090eb5c4650077f9de8ea029794edde4a2851550c0d99",
       "year": 2005,
       "yearBasis": "openalex.year",
       "yearRaw": "2005",
@@ -186,7 +184,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "58d1ff25e3805411e7d84f1ff145203a8f7552ae4c41a7ed259c40e97a7affa3",
       "year": 2020,
       "yearBasis": "openalex.year",
       "yearRaw": "2020",
@@ -216,7 +213,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "534e5bf92eb9f1beb82d5bf4c75cdb2bbaf2b976e9f6c470b218f42e5162a9b9",
       "year": 2025,
       "yearBasis": "openalex.year",
       "yearRaw": "2025",
@@ -246,7 +242,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND | BIB_AUTHORS_AND_PAGES_VERIFIED_CVF"
       },
-      "source_sha256": "a8bd6f1db87dac8dcb1afa22fd9c32cf8a0a9b39093d26f64b04fb18c47628c1",
       "year": 2025,
       "yearBasis": "openalex.year",
       "yearRaw": "2025",
@@ -276,7 +271,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "94cba1b36beae15b1bc479c34453e8005fe72929edd3b049a7c8bc342f49b9c8",
       "year": 2024,
       "yearBasis": "openalex.year",
       "yearRaw": "2025",
@@ -306,7 +300,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "f3bb94af37a9a96d236c0e31b6e01836ff8ab5178031a54a05e30873ca7367a8",
       "year": 2026,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -336,7 +329,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "fe0364a98ff2fb95dd8fd849545744d2ecf33327773b498dd606a69e8d902015",
       "year": 2024,
       "yearBasis": "openalex.year",
       "yearRaw": "2024",
@@ -366,7 +358,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "526028886743641bf0882b7c5bbd9861bc3c7fffbb6cc904e76e5ad4fb8f4911",
       "year": 2024,
       "yearBasis": "openalex.year",
       "yearRaw": "2024",
@@ -396,7 +387,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "983117aa3cdb211371d13caa44aedd124bbd020cd9da2fecd8409eb734133823",
       "year": 2025,
       "yearBasis": "openalex.year",
       "yearRaw": "2025",
@@ -426,7 +416,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "cd76a6c6049fcae71642f44f8e617900c01c5a4c3e3b3da23faff7035ad519a5",
       "year": 2025,
       "yearBasis": "openalex.year",
       "yearRaw": "2025",
@@ -457,7 +446,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "439d05493775867aa99ea443aadc4f08f342d78388c3fd9563297c5c4ed92395",
       "year": 2026,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -487,7 +475,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "80a93b50c4745f13fbb5e93b946956bcbb45447c11b64f3f039fa3accc498cbe",
       "year": 2026,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -515,7 +502,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "ece8542844793062123d72fca4c30cd9d45c688cf17a4ede932e3ab903d6eaa8",
       "year": 2025,
       "yearBasis": "openalex.year",
       "yearRaw": "2025",
@@ -545,7 +531,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "cf46991d29ebcd4e4d201e9ecdb16d5d0f7f65f4e57d6584db8f21d214120f66",
       "year": 2026,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -575,7 +560,6 @@
         },
         "verification_scope": "SEE_KEY_SOURCE_REGISTER"
       },
-      "source_sha256": "c95ae720938adf691e68f621cd5a231c85db4dd9ad5741f6848c316467ba47f4",
       "year": 2026,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -605,7 +589,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "cd95a18a1bbe6b6b649bbb149b29c623e3e9bd39d72f88210a5c15c7dbbf83ac",
       "year": 2026,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -635,7 +618,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "971be41e79c6dfac8fa22b406fb8d8e000dd2d2d1e3d5552f7c99b7e934c8f27",
       "year": 2026,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -665,7 +647,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "43ea254ec13d035b8649b0c8411d17e584a2770f7adacba7352927298e0c6220",
       "year": 2026,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -695,7 +676,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "631edaedd09bc92b17de1d5ba53edd50f3f4a5e75eef2ed5fee1c99819fa07c1",
       "year": 2008,
       "yearBasis": "openalex.year",
       "yearRaw": "2008",
@@ -725,7 +705,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND | BIB_PAGES_643–648_NOT_VERIFIED_FROM_PUBLISHER"
       },
-      "source_sha256": "be459ef92d81d4a3cee7976ce9a87a6d5a4687a7dd506f0bac2d1fbba5f4cbd7",
       "year": 2014,
       "yearBasis": "openalex.year",
       "yearRaw": "2014",
@@ -755,7 +734,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "72c72e9a8bcb971833a26886661004e56417040ea4f445de8e5f785613d8e93a",
       "year": 2021,
       "yearBasis": "openalex.year",
       "yearRaw": "2021",
@@ -787,7 +765,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "02ccf87cdf942fb5d6236af0716f10b01b226d3414cdc2ed31435a7094be61f0",
       "year": 2022,
       "yearBasis": "openalex.year",
       "yearRaw": "2022",
@@ -817,7 +794,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "d399aa66e2ea746672c4ffa85af6a77b6a586c2295ae355424a6d9bce3a2c3f4",
       "year": 2022,
       "yearBasis": "openalex.year",
       "yearRaw": "2022",
@@ -847,7 +823,6 @@
         },
         "verification_scope": "SEE_KEY_SOURCE_REGISTER"
       },
-      "source_sha256": "68e01526e7aef88620fc35b3b9ba54c6d097a4bc559c9e62f53811d76521a1ee",
       "year": 2024,
       "yearBasis": "openalex.year",
       "yearRaw": "2024",
@@ -877,7 +852,6 @@
         },
         "verification_scope": "SEE_KEY_SOURCE_REGISTER"
       },
-      "source_sha256": "265a12bbec98f0119e1f342a02e3a79aa1d7ef5d96cb1ff92f26d0d5af3df863",
       "year": 2026,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -905,7 +879,6 @@
         },
         "verification_scope": "SEE_KEY_SOURCE_REGISTER | BIB_AUTHORS_UNAVAILABLE_ANONYMOUS_SUBMISSION | BIB_YEAR_AND_FINAL_VENUE_UNCONFIRMED"
       },
-      "source_sha256": "cdc0dc4a90c4c4e6e441c9bf381a6c55ee8c762c92ab76fa413b9c4b5f26ea5b",
       "year": null,
       "yearBasis": "unavailable",
       "yearRaw": null,
@@ -935,7 +908,6 @@
         },
         "verification_scope": "SEE_KEY_SOURCE_REGISTER | BIB_AUTHORS_VERIFIED_ARXIV_V3"
       },
-      "source_sha256": "1275d2d50879fee7383d656715b8af27b8969f7ad0d738392200fb900eca6ecf",
       "year": 2026,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -965,7 +937,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "c56ca25eb1f304545edc0b7de706a1e86d4a167eef65e024f92e84ed560ab6b4",
       "year": 2024,
       "yearBasis": "openalex.year",
       "yearRaw": "2024",
@@ -995,7 +966,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "0559bfaa5d7010c629d75ae399c99f1ec6d653c9b3a35eb02b2e505dedb353f5",
       "year": 2025,
       "yearBasis": "openalex.year",
       "yearRaw": "2025",
@@ -1027,7 +997,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "bcfa4df3df1f6ed648f169682c15631aa01d64b2a8d80388e771644c75b9a1ca",
       "year": 2025,
       "yearBasis": "openalex.year",
       "yearRaw": "2025",
@@ -1057,7 +1026,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND | BIB_MATCHES_ARXIV_2512.15649V2 | EMNLP_2026_MAIN_145_IS_LATER_VERSION_WITH_DIFFERENT_AUTHOR_LIST"
       },
-      "source_sha256": "a9a40e54e817ed94f14f8048aac5fc1d6fe04435b0fc5971456cb22d97ed4584",
       "year": 2025,
       "yearBasis": "openalex.year",
       "yearRaw": "2025",
@@ -1087,7 +1055,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "084f1f72ea833cec0aa51a627adf2f6adcd161af7b59d3697f9dcda8b31881d0",
       "year": 2026,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -1119,7 +1086,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND | BIB_TITLE_LISTED_NEURIPS_2026 | METHOD_SUMMARY_ARXIV_V2"
       },
-      "source_sha256": "de1b0ea0d88394ac390d170a97ed36d2bbaf721ab71cf6a089efaef5952841d9",
       "year": 2026,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -1147,7 +1113,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "9e20c738a659167bb06c3f1f8c9ba2b7226e8e419fc2d500ad4125f31c9841c6",
       "year": 2021,
       "yearBasis": "openalex.year",
       "yearRaw": "2021",
@@ -1177,7 +1142,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "124160afcec6311a7a00c8b85d72d4e630af429e633ce002fbdaf0a28f6cd586",
       "year": 2022,
       "yearBasis": "openalex.year",
       "yearRaw": "2022",
@@ -1207,7 +1171,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "84f5275d0238ff4b12b8e15b24d6769411d036fef015697b82c764731f63f89e",
       "year": 2024,
       "yearBasis": "openalex.year",
       "yearRaw": "2024",
@@ -1237,7 +1200,6 @@
         },
         "verification_scope": "SEE_KEY_SOURCE_REGISTER"
       },
-      "source_sha256": "485a820edf727135bff4cc3a5c7b6078823b8096cef2c62f0a1a04f5f1d02ad7",
       "year": 2024,
       "yearBasis": "openalex.year",
       "yearRaw": "2024",
@@ -1267,7 +1229,6 @@
         },
         "verification_scope": "SEE_KEY_SOURCE_REGISTER"
       },
-      "source_sha256": "b3addc21b64e904804dd4501c8d942fcc7b8270d6ab072f268df1265effea490",
       "year": 2024,
       "yearBasis": "openalex.year",
       "yearRaw": "2025",
@@ -1297,7 +1258,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "eb70183ebcc80d5426cbcfb9544dbb3ae11b8aae390e7881b210ab0980f37760",
       "year": 2024,
       "yearBasis": "openalex.year",
       "yearRaw": "2025",
@@ -1325,7 +1285,6 @@
         },
         "verification_scope": "SEE_KEY_SOURCE_REGISTER | BIB_AUTHORS_UNAVAILABLE_ANONYMOUS_SUBMISSION | BIB_YEAR_FROM_EXISTING_CARD | BIB_FINAL_VENUE_UNCONFIRMED"
       },
-      "source_sha256": "0ac7b34c6a274b043fb1c12a3e8936b30e932b6d382e9ab0282a9441585fc432",
       "year": 2026,
       "yearBasis": "bib.year",
       "yearRaw": "2026",
@@ -1353,7 +1312,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "7ea5d5b76cab121ed78adb96326d059c700aab35c391b26bd15e841f3d4be6bd",
       "year": 2026,
       "yearBasis": "bib.year",
       "yearRaw": "2026",
@@ -1383,7 +1341,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "32bb38ad3d852ad714ddc87676a904e59b45868236939706f6746db81026d1da",
       "year": 2026,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -1411,7 +1368,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "4b316c6235b31c1b00e53d748b0e80e44d1ca442a5e80b0d57d7e07e5733e21b",
       "year": 2025,
       "yearBasis": "openalex.year",
       "yearRaw": "2025",
@@ -1439,7 +1395,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND | BIB_AUTHORS_VERIFIED_ICLR_2026_PROCEEDINGS | PROCEEDINGS_JINGYING_ZENG_PDF_JOY_ZENG"
       },
-      "source_sha256": "8c9097b41469ce82bd51e422d36ea8da4b4889e88c925c90bed13495b2298886",
       "year": 2025,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -1469,7 +1424,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND | BIB_AUTHORS_VERIFIED_ARXIV_V2 | BIB_YEAR_FIRST_PREPRINT_2025_REVISION_2026 | BIB_FINAL_VENUE_UNCONFIRMED"
       },
-      "source_sha256": "db1e6ddedc37c2fd9bdbe143344c23be4bcedf75788c297a7aea5d78a96893de",
       "year": 2025,
       "yearBasis": "openalex.year",
       "yearRaw": "2025",
@@ -1499,7 +1453,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "bf822eeb6bd3338cfcce23e5363062b26ba286edda894ea94a0cc3c4262075f5",
       "year": 2026,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -1529,7 +1482,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "a80a4591d45580074b2d94f175f0fd3562264557f9ecca1cc0588fecb9f09d63",
       "year": 2026,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -1557,7 +1509,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "f5b03a3c08e4a654f3d369086adf166a59018966472101f5505fc57b0087ca3e",
       "year": 2025,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -1587,7 +1538,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "7ef35c4a4151dab3ad9ff8c02a850843682bf6e424211b835e2d46c92e7d3e52",
       "year": 2026,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -1617,7 +1567,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND | BIB_CHAPTER_YEAR_2009_VERIFIED_SPRINGER | CONFERENCE_YEAR_2006"
       },
-      "source_sha256": "84a48b525bc25f111e37e7547e5506d1eb0df1e105e51f34cc8fdd9b8b259f7e",
       "year": 2009,
       "yearBasis": "openalex.year",
       "yearRaw": "2009",
@@ -1647,7 +1596,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "5a93d72e519502286924fa5d45847008aee6812f9aead227980bea5fb9a65009",
       "year": 2010,
       "yearBasis": "openalex.year",
       "yearRaw": "2010",
@@ -1677,7 +1625,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND | BIB_AUTHORS_VERIFIED_AUTHOR_INSTITUTION"
       },
-      "source_sha256": "c68eb68816ac6f38a7bdce4b2660828333f9940c5621bdd7917af5002456d3d3",
       "year": 2011,
       "yearBasis": "openalex.year",
       "yearRaw": "2011",
@@ -1707,7 +1654,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "f85d7bc7e2990484ec225fccbad15ee3d01f86c155e8490ca78a2adb079392a7",
       "year": 2015,
       "yearBasis": "openalex.year",
       "yearRaw": "2015",
@@ -1737,7 +1683,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND | BIB_AUTHORS_VERIFIED_AUTHOR_LAB_PUBLICATIONS"
       },
-      "source_sha256": "330da632cc884159040c30235b72f914d321d6edf835e46a4948c41aa855174f",
       "year": 2017,
       "yearBasis": "openalex.year",
       "yearRaw": "2017",
@@ -1767,7 +1712,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "e42b6c4821727f982f9a03e041efd90ac7bf26609351cd11c8f98530713d8416",
       "year": 2021,
       "yearBasis": "openalex.year",
       "yearRaw": "2021",
@@ -1797,7 +1741,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "8fc190cd19e1d12e45af1a6d1d57ac76071ce043a913a8a72e98020968d932a5",
       "year": 2022,
       "yearBasis": "openalex.year",
       "yearRaw": "2022",
@@ -1827,7 +1770,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND | BIB_AUTHORS_VERIFIED_AAAI_PROCEEDINGS"
       },
-      "source_sha256": "f1a3e31bdc99247eae7fbbe4cd7bd8e8697d96a49b6543ed7c49080a0f12d6e3",
       "year": 2023,
       "yearBasis": "openalex.year",
       "yearRaw": "2023",
@@ -1857,7 +1799,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND | BIB_AUTHORS_VERIFIED_ARXIV_AND_INSTITUTIONAL_ICDM_RECORD"
       },
-      "source_sha256": "f85ea1b772f84bb39fb81d6dc8e97eea09eac4c4a320aa980c9a07f2cb5ac833",
       "year": 2023,
       "yearBasis": "openalex.year",
       "yearRaw": "2023",
@@ -1887,7 +1828,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND | BIB_AUTHORS_VERIFIED_ACL_ANTHOLOGY"
       },
-      "source_sha256": "52675ca7c9db688d9f1a09d1d58ddbae1d456be9436cfec09a119fad61e282f4",
       "year": 2024,
       "yearBasis": "openalex.year",
       "yearRaw": "2024",
@@ -1917,7 +1857,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "6bbd8a569226e487066524df40bdd06c592a1ae5cb7f9b9349bab6272226b4ae",
       "year": 2024,
       "yearBasis": "openalex.year",
       "yearRaw": "2024",
@@ -1947,7 +1886,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "0ae44577b33ad7fed791c70e0442563a324f8e8efd9e262d5e7611f6cb00e435",
       "year": 2025,
       "yearBasis": "openalex.year",
       "yearRaw": "2025",
@@ -1975,7 +1913,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "b58d403750764a269944578c606fc5d2f4bd38d1ea945670c4c1142b1108483e",
       "year": 2025,
       "yearBasis": "openalex.year",
       "yearRaw": "2025",
@@ -2005,7 +1942,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "c559e5c6729d416d6e306918cc1cad41fc945dfe10d61effa250a0e69cb87588",
       "year": 2025,
       "yearBasis": "openalex.year",
       "yearRaw": "2025",
@@ -2035,7 +1971,6 @@
         },
         "verification_scope": "NOT_INDEPENDENTLY_VERIFIED_THIS_ROUND"
       },
-      "source_sha256": "159571f8e4ab03a0d0fc377f016867c4c376ad97078585299eb690071a67bd8e",
       "year": 2026,
       "yearBasis": "openalex.year",
       "yearRaw": "2026",
@@ -5639,418 +5574,353 @@
   "paperThemes": [
     {
       "node_id": "font-cards:P001",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P002",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P003",
       "themes": [
         "themes:T02"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P004",
       "themes": [
         "themes:T02"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P005",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P006",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P007",
       "themes": [
         "themes:T01"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P008",
       "themes": [
         "themes:T02"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P009",
       "themes": [
         "themes:T02"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P010",
       "themes": [
         "themes:T02"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P011",
       "themes": [
         "themes:T02"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P012",
       "themes": [
         "themes:T02"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P013",
       "themes": [
         "themes:T02"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P014",
       "themes": [
         "themes:T01"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P015",
       "themes": [
         "themes:T02"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P016",
       "themes": [
         "themes:T02"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P017",
       "themes": [
         "themes:T02"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P018",
       "themes": [
         "themes:T02"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P019",
       "themes": [
         "themes:T02",
         "themes:T04"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P020",
       "themes": [
         "themes:T01"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P021",
       "themes": [
         "themes:T01"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P022",
       "themes": [
         "themes:T01"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P023",
       "themes": [
         "themes:T01"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P024",
       "themes": [
         "themes:T01"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P025",
       "themes": [
         "themes:T01"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P026",
       "themes": [
         "themes:T01"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P027",
       "themes": [
         "themes:T01",
         "themes:T02"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P028",
       "themes": [
         "themes:T01"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P029",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P030",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P031",
       "themes": [
         "themes:T02"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P032",
       "themes": [
         "themes:T02"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P033",
       "themes": [
         "themes:T02"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P034",
       "themes": [
         "themes:T02"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P035",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P036",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P037",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P038",
       "themes": [
         "themes:T03"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P039",
       "themes": [
         "themes:T03"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P040",
       "themes": [
         "themes:T03"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P041",
       "themes": [
         "themes:T02",
         "themes:T03"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P042",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P043",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P044",
       "themes": [
         "themes:T04"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P045",
       "themes": [
         "themes:T04"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P046",
       "themes": [
         "themes:T04"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P047",
       "themes": [
         "themes:T02",
         "themes:T04"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P048",
       "themes": [
         "themes:T04"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P049",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P050",
       "themes": [
         "themes:T04"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P051",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P052",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P053",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P054",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P055",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P056",
       "themes": [
         "themes:T01"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P057",
       "themes": [
         "themes:T01"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P058",
       "themes": [
         "themes:T01"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P059",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P060",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P061",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P062",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P063",
-      "themes": [],
-      "basis": "直接相关性复核"
+      "themes": []
     },
     {
       "node_id": "font-cards:P064",
       "themes": [
         "themes:T01"
-      ],
-      "basis": "直接相关性复核"
+      ]
     },
     {
       "node_id": "font-cards:P065",
       "themes": [
         "themes:T01"
-      ],
-      "basis": "直接相关性复核"
+      ]
     }
   ],
   "stories": [
