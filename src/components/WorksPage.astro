@@ -4,6 +4,7 @@
 // (problem / my part & AI / verification / change / number / stack / links).
 import Base from '../layouts/Base.astro';
 import { works } from '../content/works';
+import { ghost } from '../content/ghost';
 import { t, href, type Lang } from '../i18n/ui';
 
 interface Props { lang: Lang }
@@ -92,6 +93,19 @@ const supportingCopy = {
     );
   })}
 
+  <article class="work-entry more-work" id="ghost-in-the-crowd">
+    <a class="more-shot" href={href(lang, '/works/ghost-in-the-crowd')} tabindex="-1" aria-hidden="true"><img src="/media/ghost/suspect.webp" width="1320" height="960" alt="" loading="lazy" /></a>
+    <div>
+      <p class="project-kicker mono">{ghost.card.kicker[lang]}</p>
+      <h2 lang="en">{ghost.name}</h2>
+      <p class="project-point">{ghost.card.line[lang]}</p>
+      <div class="links">
+        <a class="action" href={href(lang, '/works/ghost-in-the-crowd')}>{ghost.card.more[lang]} →</a>
+        <a class="action" href={ghost.repo} rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </article>
+
   <dialog class="lightbox" id="capture-lightbox" aria-labelledby="capture-lightbox-title">
     <div class="lightbox-top"><p id="capture-lightbox-title">{g.enlarge}</p><button type="button" id="capture-lightbox-close">{d.atlas.close}</button></div>
     <div class="img-view" tabindex="0"><img id="capture-lightbox-img" alt="" /></div>
@@ -172,6 +186,9 @@ const supportingCopy = {
   .supporting-zoom { display: block; text-align: left; border: 0; background: transparent; padding: 0; max-width: 100%; cursor: zoom-in; }
   .supporting-zoom img { display: block; width: auto; max-width: 100%; height: auto; max-height: 720px; object-fit: contain; object-position: left; border: 1px solid var(--line); }
   .supporting-zoom span { display: block; color: var(--accent); font-size: 0.8125rem; padding: 8px 0; }
+  .more-work { display: grid; grid-template-columns: 0.8fr 1.35fr; gap: 20px 48px; align-items: center; }
+  .more-work h2 { font-size: clamp(1.6rem, 2.5vw, 2rem); line-height: 1.35; margin: 14px 0 18px; letter-spacing: -0.03em; }
+  .more-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 5px; }
   .project-kicker { color: var(--accent); font-size: 0.8125rem; }
   .project-copy h2 { font-size: clamp(1.6rem, 2.5vw, 2rem); line-height: 1.35; margin: 14px 0 18px; letter-spacing: -0.03em; }
   .project-point { font-size: 1.2rem; line-height: 1.7; font-weight: 500; margin-bottom: 12px; text-wrap: pretty; }
@@ -204,5 +221,6 @@ const supportingCopy = {
     .project-actions { grid-column: 1; grid-row: 3; }
     .capture-thumb img { height: 62px; } .capture-thumb span { font-size: 0.7rem; }
     .work-facts { grid-template-columns: 1fr; } .lightbox { padding: 14px; }
+    .more-work { grid-template-columns: 1fr; }
   }
 </style>
